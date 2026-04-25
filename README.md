@@ -24,7 +24,7 @@ While I recognize that learning is a continuous process, I am ready to apply my 
 
 ###  Back-End Development
 
-* Node.js and Express
+* Node.js, React and Express
 * RESTful APIs
 * Database management (MongoDB or SQL)
 
@@ -61,10 +61,3 @@ I am actively seeking opportunities where I can:
 
 I am excited about the journey ahead and open to opportunities that will challenge me and help me grow.
 
-
-
-* Replace placeholders with your actual info
-* Add **1–2 real projects** if you have them (this strengthens it a lot)
-* Keep it honest—don’t claim skills you can’t demonstrate
-
-If you want, I can upgrade this further by tailoring it to your exact stack (React, Python, etc.) or help you add your projects in a way that impresses recruiters.
